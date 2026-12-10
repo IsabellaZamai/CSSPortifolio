@@ -6,7 +6,7 @@ O site possui um visual personalizado, com cores em tons de roxo, elementos deco
 
 link para o portifolio:
 
-https://app.netlify.com/projects/cssportifolio-i76v/overview
+https://cssportifolioisazamai.netlify.app
 
 ## ✨ Funcionalidades
 
