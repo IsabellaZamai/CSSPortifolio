@@ -4,6 +4,10 @@ Este projeto consiste em um site pessoal desenvolvido utilizando **HTML e CSS**,
 
 O site possui um visual personalizado, com cores em tons de roxo, elementos decorativos e uma organização simples e agradável.
 
+link para o portifolio:
+
+https://app.netlify.com/projects/cssportifolio-i76v/overview
+
 ## ✨ Funcionalidades
 
 - Apresentação pessoal com foto e informações.
